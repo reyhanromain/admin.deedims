@@ -1,7 +1,7 @@
 # Production and Staging Deployment
 
 Deedims runs two isolated Docker Compose projects on one host — the NAS
-(`nas-server`, user `claudeagent`), which also hosts the self-hosted GitHub
+(`homeserver`, user `claudeagent`), which also hosts the self-hosted GitHub
 Actions runner labelled `deedims-deploy`:
 
 | Environment | Branch | Hostname | Compose project | Data volume | Host ports |
